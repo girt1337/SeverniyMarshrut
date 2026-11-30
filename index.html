@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f3025">
+  <meta name="description" content="Северный маршрут — концепция клуба небольших путешествий и походов выходного дня по красивым природным местам России.">
+  <title>Северный маршрут — путешествия ближе, чем кажется</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Северный маршрут — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 52 38" fill="none"><path d="M3 32 19 9l8 11 6-8 16 20H3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m14 20 5 4 5-2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="m27 20 6-8 5 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">Северный<br>маршрут</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+        <a href="#why">Зачем ехать</a>
+        <a href="#services">Форматы</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#process">Как проходит</a>
+        <a href="#places">Места</a>
+        <a href="#routes">Маршруты</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="button button-small header-cta" href="#contact">Оставить заявку <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Клуб небольших путешествий</p>
+        <h1 id="hero-title">Сменить ритм.<br><em>Найти своё</em> место.</h1>
+        <p class="hero-copy">Путешествия выходного дня по красивым природным местам России — в небольшой компании и без сложного планирования.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#routes">Выбрать маршрут <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#services">Узнать о клубе <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta" aria-label="Формат путешествий">
+          <span><strong>01—02</strong> дня</span>
+          <i></i>
+          <span><strong>до 12</strong> участников</span>
+          <i></i>
+          <span><strong>4 сезона</strong> открытий</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#why" aria-label="Прокрутить к следующему разделу"><span class="scroll-cue-wheel"></span><span>Листайте вниз</span></a>
+      <div class="hero-index" aria-hidden="true">01 / ПУТЕШЕСТВИЯ</div>
+    </section>
+
+    <!-- 2. Боли клиента -->
+    <section class="section section-problems" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-heading heading-split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Знакомое чувство?</p>
+            <h2 id="why-title">Хочется уехать,<br><em>но всё время что-то мешает.</em></h2>
+          </div>
+          <p class="section-intro">Иногда для маленького приключения не хватает не желания, а компании, времени на подготовку или уверенности, с чего начать.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal">
+            <span class="problem-number">01</span>
+            <div class="problem-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="18" cy="16" r="7"/><path d="M5 39c0-7.2 5.8-13 13-13s13 5.8 13 13M33 12a6 6 0 0 1 0 12m3 4c4.2 1.3 7 5.2 7 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>Некому составить компанию</h3>
+            <p>Друзья заняты, планы не совпадают, а одному отправляться в незнакомое место не всегда комфортно.</p>
+          </article>
+          <article class="problem-card reveal reveal-delay-1">
+            <span class="problem-number">02</span>
+            <div class="problem-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="30" rx="4"/><path d="M16 6v9m16-9v9M8 20h32M16 27h7m-7 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <h3>Сложно всё организовать</h3>
+            <p>Нужно выбрать место, продумать дорогу, собрать вещи и разобраться, что ждёт на маршруте.</p>
+          </article>
+          <article class="problem-card reveal reveal-delay-2">
+            <span class="problem-number">03</span>
+            <div class="problem-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 6 7 39h34L24 6Z"/><path d="m15 31 6-8 5 5 4-5 5 8M24 6v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Непонятно, подойдёт ли маршрут</h3>
+            <p>Хочется красивых видов, но без неожиданной сложности и испытаний, к которым ты не готов.</p>
+          </article>
+        </div>
+        <div class="problem-answer reveal"><span class="answer-mark" aria-hidden="true">↗</span><p><strong>«Северный маршрут» задуман, чтобы убрать лишние сложности.</strong> Выбираешь направление — остальное складывается в понятный план путешествия.</p><a class="text-link" href="#services">Как устроен клуб <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <!-- 3. Услуги / что предлагаем + о клубе -->
+    <section class="section section-services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading heading-center reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Что мы предлагаем <span class="eyebrow-line"></span></p>
+          <h2 id="services-title">Маленькие поездки.<br><em>Большие впечатления.</em></h2>
+          <p class="section-intro">«Северный маршрут» — концепция клуба для тех, кто хочет чаще бывать на природе, открывать новые места и делить дорогу с единомышленниками.</p>
+        </div>
+
+        <div class="services-layout">
+          <div class="services-photo reveal">
+            <img src="assets/about-lake.webp" alt="Скалистый карьерный водоём в окружении карельского леса" loading="lazy">
+            <div class="photo-note"><span class="photo-note-dot"></span> Ближе к природе — ближе к себе</div>
+          </div>
+          <div class="service-list">
+            <article class="service-item reveal">
+              <span class="service-index">01</span>
+              <div><h3>Маршруты на один день</h3><p>Небольшая перезагрузка без отпуска и долгих сборов. Вернуться домой можно уже вечером.</p></div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-item reveal reveal-delay-1">
+              <span class="service-index">02</span>
+              <div><h3>Путешествия выходного дня</h3><p>Два дня среди лесов, озёр и северных пейзажей — с возможностью ненадолго замедлиться.</p></div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="service-item reveal reveal-delay-2">
+              <span class="service-index">03</span>
+              <div><h3>Знакомство с природой</h3><p>Простые и более насыщенные маршруты, чтобы постепенно находить свой комфортный формат.</p></div>
+              <span class="service-arrow" aria-hidden="true">↗</span>
+            </article>
+            <p class="service-footnote">Форматы и условия приведены для демонстрации концепции клуба.</p>
+          </div>
+        </div>
+        <div class="process-strip reveal" id="process" aria-labelledby="process-title">
+          <div class="process-intro"><p class="eyebrow"><span class="eyebrow-line"></span> Как это устроено</p><h3 id="process-title">От идеи до поездки —<br><em>четыре понятных шага.</em></h3></div>
+          <ol class="process-steps">
+            <li><span>01</span><strong>Выбрать маршрут</strong></li>
+            <li><span>02</span><strong>Оставить заявку</strong></li>
+            <li><span>03</span><strong>Уточнить детали</strong></li>
+            <li><span>04</span><strong>Отправиться в путь</strong></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Преимущества -->
+    <section class="section section-benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="benefits-bg-lines" aria-hidden="true"></div>
+      <div class="container benefits-inner">
+        <div class="benefits-heading reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Почему с нами</p>
+          <h2 id="benefits-title">Свобода<br><em>без лишних забот.</em></h2>
+          <p>Продуманный формат помогает сосредоточиться на самом важном — дороге, природе и новых впечатлениях.</p>
+          <a class="button button-outline-light" href="#routes">Подобрать маршрут <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="benefits-grid">
+          <article class="benefit reveal"><span class="benefit-icon" aria-hidden="true">✳</span><h3>Небольшая компания</h3><p>Больше пространства, спокойнее темп и возможность познакомиться.</p></article>
+          <article class="benefit reveal reveal-delay-1"><span class="benefit-icon" aria-hidden="true">⌁</span><h3>Понятный план</h3><p>Заранее известны формат, продолжительность и уровень сложности.</p></article>
+          <article class="benefit reveal reveal-delay-2"><span class="benefit-icon" aria-hidden="true">♧</span><h3>Разные уровни</h3><p>Можно начать с лёгкой прогулки и постепенно выбирать новые вызовы.</p></article>
+          <article class="benefit reveal reveal-delay-3"><span class="benefit-icon" aria-hidden="true">✦</span><h3>Впечатления рядом</h3><p>Для хорошего путешествия не обязательно уезжать далеко и надолго.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Кейсы и фото -->
+    <section class="section section-places" id="places" aria-labelledby="places-title">
+      <div class="container">
+        <div class="section-heading heading-split reveal">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Кейсы и фото · Места, которые вдохновляют</p><h2 id="places-title">Россия — ближе,<br><em>чем кажется.</em></h2></div>
+          <p class="section-intro">Скалистые берега, тихие озёра и лесные тропы. Собрали несколько направлений, которые задают настроение нашим демонстрационным маршрутам.</p>
+        </div>
+        <div class="places-grid">
+          <article class="place-card place-large reveal">
+            <img src="assets/gallery-forest.webp" alt="Одинокий скалистый остров с соснами на закате в Карелии" loading="lazy">
+            <div class="place-overlay"><span>Карелия</span><h3>Там, где начинается тишина</h3></div>
+            <span class="place-number">01</span>
+          </article>
+          <article class="place-card reveal reveal-delay-1">
+            <img src="assets/route-karelia.webp" alt="Скалистый берег и сосны на побережье Карельского перешейка" loading="lazy">
+            <div class="place-overlay"><span>Карельский перешеек</span><h3>Озёра среди сосен</h3></div>
+            <span class="place-number">02</span>
+          </article>
+          <article class="place-card reveal reveal-delay-2">
+            <img src="assets/gallery-boardwalk.webp" alt="Подвесной мост над бурной рекой в карельском лесу" loading="lazy">
+            <div class="place-overlay"><span>Карельские пороги</span><h3>Дорога через стихию</h3></div>
+            <span class="place-number">03</span>
+          </article>
+          <article class="place-card reveal reveal-delay-3">
+            <img src="assets/gallery-trail.webp" alt="Деревянная тропа среди высоких елей и сосен" loading="lazy">
+            <div class="place-overlay"><span>Лесные маршруты</span><h3>Тишина под кронами</h3></div>
+            <span class="place-number">04</span>
+          </article>
+        </div>
+        <p class="demo-note"><span aria-hidden="true">ⓘ</span> Фотографии иллюстрируют атмосферу направлений. Это демонстрационная подборка, а не отчёт о проведённых поездках.</p>
+      </div>
+    </section>
+
+    <!-- 6. Цены / маршруты -->
+    <section class="section section-routes" id="routes" aria-labelledby="routes-title">
+      <div class="container">
+        <div class="section-heading heading-split reveal">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Выбери своё направление</p><h2 id="routes-title">Маршруты<br><em>на ближайшие выходные.</em></h2></div>
+          <p class="section-intro">Три примера путешествий разной продолжительности и сложности. Выбирай тот формат, который подходит именно тебе.</p>
+        </div>
+        <div class="route-grid">
+          <article class="route-card reveal">
+            <div class="route-image"><img src="assets/route-ladoga.webp" alt="Скалистый остров среди вод Ладожского озера" loading="lazy"><span class="route-tag">На выходные</span></div>
+            <div class="route-content">
+              <div class="route-place">Карелия <span>•</span> Ладожское озеро</div>
+              <h3>Ладожские шхеры</h3>
+              <p>Скалистые острова, сосновые берега и панорамы северного озера.</p>
+              <div class="route-meta"><span>◷ 2 дня</span><span>↗ Лёгкий</span></div>
+              <div class="route-bottom"><div><small>Демонстрационная цена</small><strong>8 900 ₽</strong></div><a class="button button-card" href="#contact" data-route="Ладожские шхеры">Выбрать <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="route-card reveal reveal-delay-1">
+            <div class="route-image"><img src="assets/route-karelia.webp" alt="Сосны на скалистом берегу озера Карельского перешейка" loading="lazy"><span class="route-tag">На один день</span></div>
+            <div class="route-content">
+              <div class="route-place">Карелия <span>•</span> Лесные озёра</div>
+              <h3>Тропы Карельского перешейка</h3>
+              <p>Живописные озёра, хвойный лес и неспешная прогулка на природе.</p>
+              <div class="route-meta"><span>◷ 1 день</span><span>↗ Лёгкий</span></div>
+              <div class="route-bottom"><div><small>Демонстрационная цена</small><strong>3 500 ₽</strong></div><a class="button button-card" href="#contact" data-route="Тропы Карельского перешейка">Выбрать <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="route-card reveal reveal-delay-2">
+            <div class="route-image"><img src="assets/route-seliger.webp" alt="Монастырский ансамбль на острове посреди озера Селигер" loading="lazy"><span class="route-tag">На выходные</span></div>
+            <div class="route-content">
+              <div class="route-place">Тверская область <span>•</span> Селигер</div>
+              <h3>Выходные на Селигере</h3>
+              <p>Спокойный отдых у воды, хвойные берега и простор для перезагрузки.</p>
+              <div class="route-meta"><span>◷ 2 дня</span><span>↗ Средний</span></div>
+              <div class="route-bottom"><div><small>Демонстрационная цена</small><strong>7 500 ₽</strong></div><a class="button button-card" href="#contact" data-route="Выходные на Селигере">Выбрать <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+        <p class="price-disclaimer">Все названия поездок, описания, цены и условия участия приведены исключительно в демонстрационных целях. Это не публичная оферта и не реальные предложения.</p>
+      </div>
+    </section>
+
+    <!-- 7. Отзывы -->
+    <section class="section section-reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-top reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> Впечатления в деталях</p><h2 id="reviews-title">Что говорят<br><em>путешественники.</em></h2></div><div class="review-stamp" aria-hidden="true"><span>↗</span><small>ИДЕЯ<br>ПУТЕШЕСТВИЯ</small></div></div>
+        <div class="demo-banner"><span aria-hidden="true">ⓘ</span><strong>Демонстрационные отзывы.</strong> Имена и тексты вымышлены, отзывы не являются реальными отзывами клиентов.</div>
+        <div class="review-grid">
+          <article class="review-card reveal"><div class="quote-mark" aria-hidden="true">“</div><p>«Понравилась сама идея — выбраться из города и не тратить вечность на подготовку. Всё выглядит просто и понятно».</p><div class="review-author"><span class="avatar avatar-one">А</span><div><strong>Анна П.</strong><small>Демонстрационный отзыв</small></div><span class="review-stars" aria-label="Пять условных звёзд">★★★★★</span></div></article>
+          <article class="review-card reveal reveal-delay-1"><div class="quote-mark" aria-hidden="true">“</div><p>«Люблю места, где можно замедлиться. Формат небольших групп кажется хорошим способом открывать новые маршруты».</p><div class="review-author"><span class="avatar avatar-two">И</span><div><strong>Иван К.</strong><small>Демонстрационный отзыв</small></div><span class="review-stars" aria-label="Пять условных звёзд">★★★★★</span></div></article>
+          <article class="review-card reveal reveal-delay-2"><div class="quote-mark" aria-hidden="true">“</div><p>«Особенно нравится, что можно выбрать прогулку на один день. Необязательно ждать большого отпуска, чтобы сменить обстановку».</p><div class="review-author"><span class="avatar avatar-three">М</span><div><strong>Мария С.</strong><small>Демонстрационный отзыв</small></div><span class="review-stars" aria-label="Пять условных звёзд">★★★★★</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Вопросы и ответы -->
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal"><p class="eyebrow"><span class="eyebrow-line"></span> Всё по полочкам</p><h2 id="faq-title">Остались<br><em>вопросы?</em></h2><p>Собрали ответы на то, о чём чаще всего хочется узнать перед первой поездкой.</p><a class="text-link" href="#contact">Задать свой вопрос <span aria-hidden="true">→</span></a></div>
+        <div class="faq-list">
+          <article class="faq-item is-open reveal">
+            <h3><button class="faq-question" type="button" aria-expanded="true"><span>Нужно ли иметь опыт походов?</span><span class="faq-plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer"><div><p>Не обязательно. В концепции клуба предусмотрены маршруты разного уровня сложности. Для первого путешествия можно выбрать лёгкую прогулку и заранее ознакомиться с её описанием.</p></div></div>
+          </article>
+          <article class="faq-item reveal">
+            <h3><button class="faq-question" type="button" aria-expanded="false"><span>Что брать с собой?</span><span class="faq-plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer"><div><p>Список вещей зависит от сезона, погоды и продолжительности маршрута. В описании каждой поездки предполагается отдельная памятка с рекомендациями по одежде, обуви и личным вещам.</p></div></div>
+          </article>
+          <article class="faq-item reveal">
+            <h3><button class="faq-question" type="button" aria-expanded="false"><span>Как выбрать подходящий маршрут?</span><span class="faq-plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer"><div><p>Смотри на продолжительность и уровень сложности. Для начала подойдёт однодневный маршрут с лёгкой нагрузкой. При необходимости можно ориентироваться на описание и задать вопрос через форму.</p></div></div>
+          </article>
+          <article class="faq-item reveal">
+            <h3><button class="faq-question" type="button" aria-expanded="false"><span>Можно ли отправиться одному?</span><span class="faq-plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer"><div><p>Да, формат небольших групп как раз предполагает возможность познакомиться с другими участниками. Конкретные условия участия в реальном клубе нужно было бы уточнять у организатора.</p></div></div>
+          </article>
+          <article class="faq-item reveal">
+            <h3><button class="faq-question" type="button" aria-expanded="false"><span>Что происходит после отправки заявки?</span><span class="faq-plus" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer"><div><p>В этом демонстрационном проекте форма не отправляет данные. В реальном сайте после подключения сервера или сервиса заявок организатор мог бы связаться с участником и уточнить детали.</p></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Форма заявки -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-landscape" aria-hidden="true"></div>
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Следующий шаг — за тобой</p>
+          <h2 id="contact-title">Пора<br><em>на свежий воздух.</em></h2>
+          <p>Выбери направление или просто расскажи, какое путешествие тебе интересно. В рамках концепции сайта это демонстрационная форма.</p>
+          <div class="contact-note"><span class="contact-note-icon" aria-hidden="true">↗</span><span>Маленький шаг к новым<br>впечатлениям начинается здесь.</span></div>
+        </div>
+        <div class="form-card reveal reveal-delay-1">
+          <div class="form-card-heading"><span class="form-kicker">ФОРМА ИНТЕРЕСА</span><span class="form-step">01 — 01</span></div>
+          <h3>Расскажи о своих планах</h3>
+          <p class="form-description">Заполни поля — и увидишь, как будет выглядеть отправка заявки на готовом сайте.</p>
+          <form id="application-form" novalidate>
+            <div class="form-grid">
+              <label class="field"><span>Твоё имя <b>*</b></span><input type="text" name="name" placeholder="Например, Алексей" autocomplete="name" required minlength="2"></label>
+              <label class="field"><span>Телефон или e-mail <b>*</b></span><input id="contact-value" type="text" name="contact" placeholder="Как с тобой связаться" autocomplete="email" required></label>
+              <label class="field field-full"><span>Что интересует? <b>*</b></span><select id="route-select" name="route" required><option value="" selected disabled>Выбери маршрут</option><option>Ладожские шхеры</option><option>Тропы Карельского перешейка</option><option>Выходные на Селигере</option><option>Пока присматриваюсь</option></select></label>
+              <label class="field field-full"><span>Комментарий <small>необязательно</small></span><textarea name="comment" rows="3" placeholder="Расскажи, что хотелось бы узнать"></textarea></label>
+            </div>
+            <label class="consent"><input type="checkbox" name="consent" required><span>Я согласен(на) с демонстрационной обработкой введённых данных для проверки формы.</span></label>
+            <button class="button button-primary form-submit" type="submit">Показать отправку заявки <span aria-hidden="true">↗</span></button>
+            <p class="form-privacy">Это учебный макет. Данные не сохраняются и никуда не передаются.</p>
+            <div class="form-success" id="form-success" role="status" aria-live="polite" hidden><span aria-hidden="true">✓</span><div><strong>Проверка пройдена!</strong><p>Демонстрационная форма сработала. Данные никуда не отправлены.</p></div></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#top" aria-label="Северный маршрут — наверх"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 52 38" fill="none"><path d="M3 32 19 9l8 11 6-8 16 20H3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m14 20 5 4 5-2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="brand-name">Северный<br>маршрут</span></a>
+      <nav class="footer-nav" aria-label="Навигация в подвале"><a href="#why">О клубе</a><a href="#services">Форматы</a><a href="#benefits">Преимущества</a><a href="#process">Как проходит</a><a href="#places">Места</a><a href="#routes">Маршруты</a><a href="#faq">FAQ</a></nav>
+      <div class="footer-email"><span>ДЕМО-КОНТАКТ</span><strong>hello@sever-route.example</strong></div>
+      <div class="footer-social" aria-label="Демонстрационные социальные сети"><a href="#contact" aria-label="Telegram (демо)">tg</a><a href="#contact" aria-label="VK (демо)">vk</a><a href="#contact" aria-label="Видео (демо)">▶</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 «Северный маршрут»</span><span>Демонстрационный проект для портфолио</span><a href="#top">Наверх ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
